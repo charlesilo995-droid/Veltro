@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Veltro",
+    "slug": "veltro",
+    "scheme": "veltro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.devwiz.veltro",
+      "permissions": [
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.VIBRATE"
+      ],
+      "intentFilters": []
+    },
+    "plugins": [
+      ["expo-calendar", {
+        "calendarPermission": "Veltro needs calendar access only when you ask it to create an event."
+      }],
+      ["expo-notifications", {
+        "icon": "./assets/notification-icon.png",
+        "color": "#8B5CF6"
+      }]
+    ]
+  }
+}
